@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Paradays parapharmacy — skincare, wellness, and everyday care essentials.">
+  <title>Paradays — Everyday Care</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="Paradays home">
+        <span>paradays</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a class="active" href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#bestsellers">Bestsellers</a>
+        <a href="#about">About us</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn search-toggle" aria-label="Open search">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        </button>
+        <button class="icon-btn" aria-label="Shopping bag">
+          <svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
+          <span class="cart-count">0</span>
+        </button>
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="search-panel">
+      <form class="search-form">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        <input type="search" placeholder="Search by brand or category..." aria-label="Search products">
+        <button type="button" class="search-close" aria-label="Close search">×</button>
+      </form>
+    </div>
+
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <a href="#home">Home</a>
+      <a href="#categories">Categories</a>
+      <a href="#bestsellers">Bestsellers</a>
+      <a href="#about">About us</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-orb orb-one"></div>
+      <div class="hero-orb orb-two"></div>
+      <div class="hero-inner">
+        <div class="hero-copy reveal">
+          <span class="eyebrow"><i></i> PARAPHARMACY ESSENTIALS</span>
+          <h1>Feel good,<br>every day.</h1>
+          <p>Pharmacy-grade skincare, supplements, and daily staples stocked without the guesswork.</p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="#bestsellers">Shop bestsellers <span>→</span></a>
+            <a class="text-link" href="#categories">Browse categories <span>↘</span></a>
+          </div>
+          <div class="trust-row">
+            <div class="trust-divider"></div>
+            <div><strong>100%</strong><small>Authentic stock</small></div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-circle">
+            <span class="leaf leaf-one"></span>
+            <span class="leaf leaf-two"></span>
+            <span class="leaf leaf-three"></span>
+            <div class="product-stage">
+              <div class="bottle bottle-back">
+                <span>PARADAYS</span>
+                <b>DAILY</b>
+                <small>VITAMINS</small>
+              </div>
+              <div class="bottle bottle-front">
+                <span>PARADAYS</span>
+                <b>HYDRATE</b>
+                <small>MOISTURE LOTION</small>
+              </div>
+              <div class="jar">
+                <span>PARADAYS</span>
+                <b>GLOW</b>
+                <small>DAILY CREAM</small>
+              </div>
+            </div>
+          </div>
+          <div class="floating-badge badge-top"><span>✓</span><div><b>Dermatologist</b><small>tested picks</small></div></div>
+          <div class="floating-badge badge-bottom"><span>♥</span><div><b>Gentle formulas</b><small>barrier-friendly</small></div></div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#categories" aria-label="Scroll to categories"><span></span> Scroll to explore</a>
+    </section>
+
+    <section class="categories section" id="categories">
+      <div class="section-heading reveal">
+        <div>
+          <span class="eyebrow"><i></i> FIND YOUR ROUTINE</span>
+          <h2>Care for every part<br>of <em>you.</em></h2>
+        </div>
+        <p>Start with the shelf that matches what you're running low on.</p>
+      </div>
+
+      <div class="category-grid">
+        <a class="category-card card-skin reveal" href="#bestsellers">
+          <span class="card-number">01</span>
+          <div class="category-icon">
+            <svg viewBox="0 0 64 64"><path d="M32 8c-8 11-16 20-16 32a16 16 0 0 0 32 0C48 28 40 19 32 8Z"/><path d="M24 43c2 5 6 7 11 7"/></svg>
+          </div>
+          <h3>Skin Care</h3>
+          <p>Cleansers, barrier creams, daily SPF</p>
+          <span class="card-arrow">→</span>
+        </a>
+        <a class="category-card card-wellness reveal" href="#bestsellers">
+          <span class="card-number">02</span>
+          <div class="category-icon">
+            <svg viewBox="0 0 64 64"><path d="M32 53C20 45 13 38 13 27c0-9 11-13 19-5 8-8 19-4 19 5 0 11-7 18-19 26Z"/><path d="M32 48V27M32 37l-8-6M32 33l7-6"/></svg>
+          </div>
+          <h3>Wellness</h3>
+          <p>Vitamins, minerals, recovery</p>
+          <span class="card-arrow">→</span>
+        </a>
+        <a class="category-card card-hair reveal" href="#bestsellers">
+          <span class="card-number">03</span>
+          <div class="category-icon">
+            <svg viewBox="0 0 64 64"><path d="M20 47c-8-6-9-17-3-25 5-7 10-10 15-10 12 0 19 9 18 20-1 9-7 15-18 17"/><path d="M23 43c-1-8 2-13 9-18 5 7 7 13 4 21"/><path d="M21 25c6 1 10 4 13 10"/></svg>
+          </div>
+          <h3>Hair Care</h3>
+          <p>Scalp treatments &amp; shampoos</p>
+          <span class="card-arrow">→</span>
+        </a>
+        <a class="category-card card-baby reveal" href="#bestsellers">
+          <span class="card-number">04</span>
+          <div class="category-icon">
+            <svg viewBox="0 0 64 64"><circle cx="32" cy="35" r="17"/><path d="M24 29c2-2 4-2 6 0M35 29c2-2 4-2 6 0M27 38c3 3 7 3 10 0"/><path d="M32 18c-2-5 1-8 6-8"/><circle cx="40" cy="10" r="3"/></svg>
+          </div>
+          <h3>Baby &amp; Family</h3>
+          <p>Fragrance-free basics for all ages</p>
+          <span class="card-arrow">→</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="products section" id="bestsellers">
+      <div class="section-heading products-heading reveal">
+        <div>
+          <span class="eyebrow"><i></i> MOST REORDERED</span>
+          <h2>Loved by <em>you.</em></h2>
+        </div>
+        <a class="text-link" href="#bestsellers">View all products <span>→</span></a>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card reveal" data-keywords="dercos vichy scalp shampoo hair care">
+          <div class="product-art art-blue">
+            <span class="pill">Bestseller</span>
+            <button class="heart" aria-label="Save Dercos to favorites">♡</button>
+            <img class="product-image" src="Product 1.png" alt="Vichy Dercos shampoo bottle">
+          </div>
+          <div class="product-info">
+            <span>SKIN &amp; SCALP</span>
+            <h3>Dercos</h3>
+            <div><strong>$28.00</strong></div>
+            <button class="add-btn" data-product="Dercos">Add to bag <span>+</span></button>
+          </div>
+        </article>
+        <article class="product-card reveal" data-keywords="eucerin dermopure cleanser wellness skin">
+          <div class="product-art art-green">
+            <span class="pill">New</span>
+            <button class="heart" aria-label="Save Eucerin to favorites">♡</button>
+            <img class="product-image" src="Product 2.png" alt="Eucerin cleanser tube">
+          </div>
+          <div class="product-info">
+            <span>WELLNESS</span>
+            <h3>Eucerin</h3>
+            <div><strong>$34.00</strong></div>
+            <button class="add-btn" data-product="Eucerin">Add to bag <span>+</span></button>
+          </div>
+        </article>
+        <article class="product-card reveal" data-keywords="cerave moisturising cream skin care">
+          <div class="product-art art-mint">
+            <button class="heart" aria-label="Save Cerave to favorites">♡</button>
+            <img class="product-image" src="Product 3.png" alt="CeraVe moisturising cream tub">
+          </div>
+          <div class="product-info">
+            <span>SKIN CARE</span>
+            <h3>Cerave</h3>
+            <div><strong>$22.00</strong></div>
+            <button class="add-btn" data-product="Cerave">Add to bag <span>+</span></button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="about-inner reveal">
+        <div class="about-art">
+          <div class="sun"></div>
+          <div class="about-leaf leaf-a"></div>
+          <div class="about-leaf leaf-b"></div>
+          <div class="about-bottle">
+            <span>PARADAYS</span><b>EVERYDAY</b><small>CARE ESSENTIALS</small>
+          </div>
+        </div>
+        <div class="about-copy">
+          <span class="eyebrow"><i></i> HOW WE CURATE</span>
+          <h2>Care you can<br><em>trust.</em></h2>
+          <p>We keep the catalog tight—mostly formulas pharmacists already recommend—so you spend less time decoding labels and more time keeping a routine.</p>
+          <div class="promise-grid">
+            <div><b>01</b><span>Tighter catalog</span></div>
+            <div><b>02</b><span>Verified sourcing</span></div>
+            <div><b>03</b><span>Low-irritant picks</span></div>
+          </div>
+          <a class="btn btn-secondary" href="#home">Back to top <span>→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <a class="brand brand-footer" href="#home">
+        <span>paradays</span>
+      </a>
+      <p>Daily staples, without the noise.</p>
+      <div class="footer-links"><a href="#categories">Categories</a><a href="#bestsellers">Bestsellers</a><a href="#about">About</a></div>
+      <small>© 2026 Paradays</small>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite"><span>✓</span><p><b>Added to your bag</b><small></small></p></div>
+  <script src="script.js"></script>
+</body>
+</html>
